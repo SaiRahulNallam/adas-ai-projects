@@ -11,7 +11,7 @@
 - Tech: Python, PyTorch, TensorFlow, OpenCV
 
 ## 3. SQL Server → Microsoft Fabric Migration (AI Agents)
-- Architecture: ![Architecture](docs/fabric_architecture.png)
+- Architecture: (docs/fabric_architecture.png)
 - Tech: C#, .NET, Azure AI Foundry, Azure OpenAI
 
 ## 4. Capstone
